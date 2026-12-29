@@ -2,7 +2,7 @@
 A curated list of awesome platforms, tools, practices and resources that helps run LLMs locally
 
 ## Table of Contents
-
+ 
 - [Inference platforms](#inference-platforms)
 - [Inference engines](#inference-engines)
 - [User Interfaces](#user-interfaces)
